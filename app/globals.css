@@ -65,6 +65,16 @@ body {
   scroll-margin-top: 7rem;
 }
 
+.article-body h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.article-body h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
 .article-body p,
 .article-body ul,
 .article-body ol {
@@ -74,6 +84,52 @@ body {
 .article-body ul,
 .article-body ol {
   padding-left: 1.4em;
+}
+
+.article-body ul {
+  list-style: disc;
+}
+
+.article-body ol {
+  list-style: decimal;
+}
+
+.article-body ul ul {
+  list-style: circle;
+}
+
+.article-body li {
+  margin: 0.35em 0;
+}
+
+.article-body li > ul,
+.article-body li > ol {
+  margin: 0.35em 0;
+}
+
+.article-body .table-wrap {
+  margin: 1.5em 0;
+  overflow-x: auto;
+}
+
+.article-body table {
+  border-collapse: collapse;
+  font-size: 0.95em;
+  line-height: 1.7;
+  min-width: 100%;
+}
+
+.article-body th,
+.article-body td {
+  border: 1px solid rgba(74, 47, 35, 0.16);
+  padding: 0.55em 0.8em;
+  text-align: left;
+  vertical-align: top;
+}
+
+.article-body th {
+  background: rgba(247, 236, 216, 0.72);
+  font-weight: 800;
 }
 
 .article-body a {
